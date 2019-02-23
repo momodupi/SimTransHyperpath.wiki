@@ -2,7 +2,7 @@ Welcome to the SimTrans wiki!
 
 ## SimTrans_Graph
 | Modules | Description | Arguments | Return |
-| -- | -------- | -------- | -- |
+|--|--------|--------|--|
 | add_node(n) | add n as a new node | *n*: node | N/A |
 | add_edge(n1, n2) | add a new edge between n1 and n2 | *n1*: start node <br> *n2*: end node | N/A |
 | add_w_edge(n1, n2, w) | add a new edge between n1 and n2 with weight w | *n1*: start node <br> *n2*: end node <br> *w*: edge weight | N/A |
