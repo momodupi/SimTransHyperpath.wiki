@@ -30,4 +30,17 @@ Welcome to the SimTrans wiki!
 | track_position(c_t) | track the position of this passenger at time c_t | *c_t*:current time | current position |
 
 
+## SimTrans_Simulator
+| Modules |Description | Arguments | Return |
+| -- |-------- | -------- | -- |
+| set_mode(mode) | set the simulator mode | *'normal'*: simulator in normal mode with transfer time, no nomalized flow <br> *'notranstime'*: simulator without transfer time, no nomalized flow <br> *'wardrop'*: simulator without transfer time, nomalized flow for wardrop | N/A |
+| run(s_time, e_time, init_num, step_num) | run simulator | *s_time*: start time <br> *e_time*: end time <br> *init_num*: initial number of passengers <br> *step_num*: number of passengers at each step | N/A |
+| plot_edge_flow(n1, n2, s_time, e_time) | plot flow for edge (n1, n2) from s_time to e_time | *n1*: start node <br> *n2*: end node <br> *s_time*: start time <br> *e_time*: end time | N/A |
+| plot_all_edges_flow(s_time, e_time) | plot flow for each edges from s_time to e_time | *s_time*: start time <br> *e_time*: end time | N/A |
+| plot_all_paths_cost(s_time, e_time) | plot cost of each path from s_time to e_time | *s_time*: start time <br> *e_time*: end time | N/A |
+| plot_all_paths_decision(s_time, e_time) | plot decision of each path from s_time to e_time | *s_time*: start time <br> *e_time*: end time | N/A |
+| plot_show() | display all plotted figure | N/A | N/A |
+
+
+
 
