@@ -1,10 +1,12 @@
 Welcome to the SimTrans wiki!
 
-# Function Description
-```python
-add_node(n)
-```
-add n as a new node
+# SimTrans_Graph
+| Modules | Description |
+| --- | --- |
+| add_node(n) | add n as a new node |
+| git diff | Show file differences that haven't been staged |
+
+
 
 - get_all_nodes(): return all nodes
 
