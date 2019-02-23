@@ -1,11 +1,11 @@
 Welcome to the SimTrans wiki!
 
 ## SimTrans_Graph
-|Modules|Description|Arguments|Return|
-|--|--------|--------|--|
-|add_node(n)|add n as a new node|*n*: node|N/A|
-|add_edge(n1, n2)|add a new edge between n1 and n2|*n1*: start node <br>*n2*: end node|N/A|
-|add_w_edge(n1, n2, w)| add a new edge between n1 and n2 with weight w | *n1*: start node <br> *n2*: end node <br> *w*: edge weight | N/A |
+| Modules |Description | Arguments | Return |
+| -- |-------- | -------- | -- |
+| add_node(n) | add n as a new node | *n*: node | N/A |
+| add_edge(n1, n2) | add a new edge between n1 and n2 | *n1*: start node <br> *n2*: end node | N/A |
+| add_w_edge(n1, n2, w) | add a new edge between n1 and n2 with weight w | *n1*: start node <br> *n2*: end node <br> *w*: edge weight | N/A |
 |update_w_edge(n1, n2, w) | update weight to the edge (n1,n2) if exists | *n1*: start node <br> *n2*: end node <br> *w*: edge weight | N/A |
 |update_w_all_edges(m_f, m_t, m_c) | update all edges weight with matrices | *m_f*: flow matrix <br> *m_t*: cost matrix <br> *m_c*: cost matrix | N/A |
 |update_flow(n1, n2, f) | update flow f for edge (n1,n2) | *n1*: start node <br> *n2*: end node <br> *f*: edge flow | N/A |
