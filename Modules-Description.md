@@ -18,7 +18,6 @@ Welcome to the SimTrans wiki!
 | remove_edge(n1, n2) | remove edge (n1,n2) if exists |
 | print_graph() | print the entire graph | *n1*: start node <br> *n2*: end node | N/A |
 | create_graph(M) | create a graph with matrix M | *M*: edge matrix | N/A |
-| create_complete_tree_graph(m_size) | generate a complete graph with size | *m_size*: number of nodes | N/A |
 | create_random_graph(m_size) | create a random graph with size | *m_size*: number of nodes | N/A |
 
 
